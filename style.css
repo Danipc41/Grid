@@ -1,0 +1,176 @@
+:root {
+  --primary-color: rgb(236, 236, 236);
+  --secondary-color: rgb(21, 21, 21);
+  --blue-color: #2bc5cd;
+  --orange-color: #ff693d;
+  --border: 2px solid var(--blue-color);
+  --spacing: 28px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background-color: rgba(0, 0, 0, 0.205);
+}
+/* Resto del CSS */
+.container {
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    justify-content: center;
+    align-content: center;
+    width: 100%;
+    height: 98vh;
+    margin: auto;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 2%;
+}
+.header{
+    grid-row: 1 / 3;
+    grid-column: 1 / 3;
+    background-color: var(--blue-color);
+    color: var(--primary-color);
+    margin: auto;
+    text-align: center;
+}
+header p{
+    text-align: center;
+    font-size: 20px;
+    margin-top: 150px;
+}
+.school {
+  background-image: url(https://images03.nicepage.com/c461c07a441a5d220e8feb1a/d8ce469044b958508f4bdbab/blueschoolbackpackwithessentialsupplies_232148207678.jpg);
+  grid-row: 1;
+  grid-column: 3 / 5;
+}
+
+.student {
+  background-image: url(https://images03.nicepage.com/c461c07a441a5d220e8feb1a/9e4ce16148dd5cbeb1065410/89f80abe-6acd-d8dc-a341-3e571206975b.jpg);
+  grid-row: 1;
+  grid-column: 5 / 7;
+}
+.main{
+    background-color: var(--primary-color);
+    color: var(--blue-color);
+    border: var(--border);
+    text-align: center;
+    grid-row: 2;
+    grid-column: 3 / 5;
+}
+main > h2{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 110px;
+}
+.time {
+  background-image: url(https://images03.nicepage.com/c461c07a441a5d220e8feb1a/773a5aa425b1502aaac14708/f2b45624-c8f6-3aa0-0ee4-58adda3c89b0.jpg);
+  grid-row: 2;
+  grid-column: 5 / 7;
+}
+
+.alumni {
+  background-image: url(https://images03.nicepage.com/c461c07a441a5d220e8feb1a/89993ff69c3e5244ad2bf1ba/blondestudentgirlissmilingholdingfoldernotebookherhandsuniversitybackground_101969664.jpg);
+  grid-row: 3;
+  grid-column: 1/3;
+}
+.footer{
+    grid-row: 3;
+    grid-column: 3 / 7;
+    background-color: var(--orange-color);
+    text-align: justify;
+    color: var(--primary-color);
+}
+footer p, h3{
+    text-align: justify;
+    font-size: 20px;
+    margin-left: 20px;
+}
+button{
+    padding: 20px;
+    font-size: large;
+    border-radius: 10px;
+    margin-left: 20px;
+
+}
+button:hover{
+    cursor: pointer;
+    transition: 0.5s;
+    transform: scale(1.1);
+}
+.alumni,
+.school,
+.student,
+.time,
+.header,
+.main,
+.footer { 
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.5);
+  background-size: cover;
+  background-position: center;
+}
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 20px;
+        height: auto;
+    }
+    
+    .header, .school, .student, .main, .time, .alumni, .footer {
+        grid-row: auto;
+        grid-column: 1;
+        min-height: 250px;
+    }
+    
+    header p {
+        margin-top: 80px;
+        padding: 0 15px;
+    }
+    
+    main>h2 {
+        margin-top: 80px;
+        padding: 0 15px;
+    }
+    
+    footer p, h3 {
+        padding: 10px;
+        margin-left: 0;
+    }
+    
+    button {
+        margin: 0 0 20px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    header p {
+        font-size: 18px;
+        margin-top: 60px;
+    }
+    
+    main>h2 {
+        font-size: 24px;
+        margin-top: 60px;
+    }
+    
+    footer p, h3 {
+        font-size: 16px;
+    }
+    
+    button {
+        padding: 15px;
+        font-size: medium;
+    }
+    
+    .alumni,
+    .school,
+    .student,
+    .time,
+    .header,
+    .main,
+    .footer {
+        min-height: 200px;
+    }
+}
